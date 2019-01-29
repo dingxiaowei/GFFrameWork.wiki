@@ -2,7 +2,7 @@
 为了让项目功能模块化，支持可复用性和可扩展性的原则，将跟游戏关联不大的功能模块单独拎出来添加到一个独立库工程。Log是游戏框架中比较重要和基础的一个功能模块。并且Log是调试的重要手段之一，游戏Debug版本在UI上显示Log也会显得尤为重要。
 
 ## 效果展示
-![](【GFFrameWork】游戏Log模块/5.png)
+![](http://dingxiaowei.cn/2019/01/12/5.png)
 
 ## 功能说明
 目前Log模块支持的功能：
@@ -37,9 +37,9 @@ demo\app\fcg_client\fcg_client\Projects
 * 编译工程
 * 打开Unity菜单栏 Tools/CopyDll/CopyXXX
 
-![](【GFFrameWork】游戏Log模块/2.png)
+![](http://dingxiaowei.cn/2019/01/12/2.png)
 修改对应的工程之后运行对应的拷贝功能
-![](【GFFrameWork】游戏Log模块/3.png)
+![](http://dingxiaowei.cn/2019/01/12/3.png)
 弹出这个弹框说明拷贝成功，然后关闭弹框，等待Unity菊花转完，更新成功！
 
 ## 可继续扩展功能
